@@ -46,7 +46,7 @@ if ('IntersectionObserver' in window && Element.prototype.animate && !returning)
           {duration:410,easing:'cubic-bezier(.2,.75,.25,1)'})
     }
   })
-  document.querySelectorAll('.card,#approach h2,#approach section,.row,.pair section,.callout,details').forEach(el => {
+  document.querySelectorAll('.card,.local-first,#approach h2,#approach section,.row,.pair section,.callout,details').forEach(el => {
     if (el.getBoundingClientRect().top >= innerHeight) observer.observe(el)
   })
 }
